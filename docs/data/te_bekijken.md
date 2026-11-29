@@ -589,3 +589,10 @@
 
 ## Hundred
 - [ ] Hundred (SERIE - 12 eps)
+
+## Outbreak Company
+- [ ] Outbreak Company (SERIE - 12 eps)
+
+## OniAi
+- [ ] OniAi (SERIE - 12 eps)
+- [ ] OniAi Specials (SPECIAL - 6 eps)

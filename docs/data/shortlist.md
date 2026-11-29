@@ -147,3 +147,5 @@
 - Yano-kun's Ordinary Days
 - Yosuga no Sora
 - Your Lie in April (Shigatsu wa Kimi no Uso)
+OniAi
+Outbreak Company
