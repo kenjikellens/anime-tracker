@@ -2,7 +2,9 @@
 
 - 9-nine- Ruler's Crown
 - A Couple of Cuckoos
-- A Silent Voice (Koe no Katachi)
+- A Silent Voice
+- A Sister's All You Need
+- Abnormal Physiology Seminar
 - Acchi Kocchi
 - AHO-GIRL
 - Akashic Records of Bastard Magic Instructor
@@ -12,17 +14,17 @@
 - Azumanga Daioh
 - Baka to Test to Shoukanjuu
 - Banished from the Hero's Party, I Decided to Live a Quiet Life in the Countryside
-- Berserk
 - Black Summoner
 - Blade Dance of the Elementalers
 - Blue Box
 - Bottom-Tier Character Tomozaki
+- Campione!
 - Can a Boy and Girl Friendship Hold Up? (No, It Can't!!)
 - Carnival Phantasm
 - Castle Town Dandelion
 - Chainsaw Man
-- Chivalry of a Failed Knight
 - Chitose Is in the Ramune Bottle
+- Chivalry of a Failed Knight
 - Clannad
 - Class President is a Maid!
 - Classroom of the Elite
@@ -42,6 +44,7 @@
 - Fruits Basket (2019)
 - Gamers!
 - Ghost Stories
+- GJ Club
 - Golden Time
 - Gonna be the Twin-Tail!!
 - Gridman Universe
@@ -54,7 +57,7 @@
 - How a Realist Hero Rebuilt the Kingdom
 - Hundred
 - I Made Friends with the Second Prettiest Girl in My Class
-- I want to eat your pancreas (Kimi no Suizou wo Tabetai)
+- I want to eat your pancreas
 - Inexpressive Kashiwada and Expressive Oota
 - Itazura na Kiss
 - Kaguya-sama: Love is War
@@ -62,8 +65,8 @@
 - Kono Oto Tomare!: Sounds of Life
 - KonoSuba: God's Blessing on This Wonderful World!
 - Ladies versus Butlers!
-- Love is Like a Cocktail
 - Love Is Indivisible by Twins
+- Love is Like a Cocktail
 - Love, Chunibyo & Other Delusions!
 - Makeine: Too Many Losing Heroines!
 - Masamune-kun's Revenge
@@ -71,30 +74,33 @@
 - Medaka Kuroiwa is Impervious to My Charms
 - Mistress Kanan is Devilishly Easy
 - Mom, I'm Sorry
+- Monogatari Series
 - More than a married couple, but not lovers.
 - My Awkward Senpai
 - My Dress-Up Darling
 - My Friend's Little Sister Has It In For Me
 - My Girlfriend is Shobitch
 - My Little Monster
-- My Little Sister Can't Be This Cute (OreImo)
+- My Little Sister Can't Be This Cute
 - My Love Story with Yamada-kun at Lv999
 - My Matchmaking Partner Is My Student, An Aggressive Trouble-Maker
 - My Stepmom's Daughter Is My Ex
-- My Teen Romantic Comedy SNAFU (Oregairu)
+- My Teen Romantic Comedy SNAFU
+- My Wife is the Student Council President
 - Nagasarete Airanto
 - Nisekoi: False Love
 - Now That I Can Control Reality With A Mouse Cursor, I'm Gonna Click Away On The Girls!
 - Nukitashi THE ANIMATION
-- Nyan Koi!
 - Nyaruko: Crawling with Love!
 - Oh Boy, Was I Wrong About Her
 - One Room
+- OniAi
 - Orange
 - Oreshura
 - ORESUKI: Are you the only one who loves me?
 - Oshi no Ko
 - Our Last Crusade or the Rise of a New World
+- Outbreak Company
 - Prison School
 - Pseudo Harem
 - Rascal Does Not Dream
@@ -113,7 +119,7 @@
 - Teasing Master Takagi-san
 - The 100 Girlfriends Who Really, Really, Really, Really, Really Love You
 - The Angel Next Door Spoils Me Rotten
-- The Café Terrace and Its Goddesses
+- The CafÃ© Terrace and Its Goddesses
 - The Children of Shiunji Family
 - The Comic Artist and His Assistants
 - The Dangers in My Heart
@@ -146,6 +152,4 @@
 - Yamada-kun and the Seven Witches
 - Yano-kun's Ordinary Days
 - Yosuga no Sora
-- Your Lie in April (Shigatsu wa Kimi no Uso)
-OniAi
-Outbreak Company
+- Your Lie in April

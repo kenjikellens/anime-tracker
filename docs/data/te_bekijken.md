@@ -30,12 +30,6 @@
 - [ ] Umamusume: Pretty Derby - Beginning of a New Era (Movie)
 - [ ] Umamusume: Cinderella Gray (Spin-Off - 23 eps)
 
-## My Matchmaking Partner Is My Student, An Aggressive Trouble-Maker
-- [ ] My Matchmaking Partner Is My Student, An Aggressive Trouble-Maker (TV Series - 12 eps)
-
-## Food for the Soul
-- [ ] Food for the Soul (TV Series - 12 eps)
-
 ## Makeine: Too Many Losing Heroines!
 - [ ] Makeine: Too Many Losing Heroines! Season 1 (12 eps)
 - [ ] Makeine: Too Many Losing Heroines! Season 2 (Announced)
@@ -67,15 +61,6 @@
 ## The Comic Artist and His Assistants
 - [ ] The Comic Artist and His Assistants (TV Series - 12 eps)
 - [ ] The Comic Artist and His Assistants Specials (6 eps)
-
-## Re:ZERO - Starting Life in Another World
-- [ ] Re:ZERO Season 1 (25 eps)
-- [ ] Re:ZERO OVA 1: Memory Snow
-- [ ] Re:ZERO OVA 2: Frozen Bond
-- [ ] Re:ZERO Season 2 (25 eps)
-- [ ] Re:ZERO Season 3 (18 eps
-- [ ] Re:ZERO Season 4 (19 eps)
-- [ ] Re:ZERO Season 5 (Upcoming)
 
 ## Berserk
 - [ ] Berserk (TV Series 1997 - 25 eps)
@@ -119,16 +104,6 @@
 - [ ] To Love Ru Darkness 2nd OVA (3 eps)
 - [ ] To Love Ru: Multiplication - Mae kara Ushiro kara (1 ep)
 
-## Date A Live
-- [ ] Date A Live (SERIE - 12 eps)
-- [ ] Date A Live: Date to Date (OVA)
-- [ ] Date A Live II (SERIE - 10 eps)
-- [ ] Date A Live II: Kurumi Star Festival (OVA)
-- [ ] Date A Live Movie: Mayuri Judgment (MOVIE)
-- [ ] Date A Live III (SERIE - 12 eps)
-- [ ] Date A Live IV (SERIE - 12 eps)
-- [ ] Date A Live V (SERIE - 12 eps)
-
 ## Gridman Universe
 - [ ] SSSS.GRIDMAN (SERIE - 12 eps)
 - [ ] SSSS.DYNAZENON (SERIE - 12 eps)
@@ -138,7 +113,7 @@
 - [ ] Acchi Kocchi (SERIE - 12 eps)
 - [ ] Acchi Kocchi: Place=Place (OVA - 1 ep)
 - [ ] Acchi Kocchi Youchien (SPECIAL - 12 eps)
- 
+
 ## Baka to Test to Shoukanjuu
 - [ ] Baka to Test to Shoukanjuu (TV Series - 13 eps)
 - [ ] Baka to Test to Shoukanjuu Specials (6 eps)
@@ -146,14 +121,7 @@
 - [ ] Baka to Test to Shoukanjuu Ni! (TV Series - 13 eps)
 - [ ] Baka to Test to Shoukanjuu Ni! Specials (6 eps)
 - [ ] Baka to Test to Shoukanjuu: Christmas Special (1 ep)
- 
-## Nisekoi: False Love
-- [ ] Nisekoi (SERIE - 20 eps)
-- [ ] Nisekoi OVA (OVA - 3 eps)
-- [ ] Nisekoi: (SERIE - 12 eps)
-- [ ] Nisekoi: OVA (OVA - 2 eps)
-- [ ] Nisekoimonogatari (ONA - 1 ep)
- 
+
 ## Mayo Chiki!
 - [ ] Mayo Chiki! (TV Series - 13 eps)
 
@@ -173,11 +141,6 @@
 - [ ] My Wife is the Student Council President OVA (OVA - 1 ep)
 - [ ] My Wife is the Student Council President+! (TV Series - 12 eps)
 - [ ] My Wife is the Student Council President: Wife Theater (Special - 12 eps)
-
-## A Sister's All You Need
-- [ ] A Sister's All You Need (TV Series - 12 eps)
-- [ ] A Sister's All You Need Specials (Special - 2 eps)
-- [ ] ◯◯ sae Ireba Ii. (ONA - 6 eps)
 
 ## Food Wars!
 - [ ] Food Wars! (TV Series - 24 eps)
@@ -222,22 +185,11 @@
 ## Itazura na Kiss
 - [ ] ItaKiss (TV Series - 25 eps)
 
-## Tomo-chan is a Girl!
-- [ ] Tomo-chan Is a Girl! (TV Series - 13 eps)
-
-## My Friend's Little Sister Has It In For Me
-- [ ] My Friend's Little Sister Has It In for Me! (TV Series - 12 eps)
-
 ## Mistress Kanan is Devilishly Easy
 - [ ] Mistress Kanan is Devilishly Easy (TV Series - 12 eps)
 
 ## World's End Harem
 - [ ] World's End Harem (TV Series - 11 eps)
-
-## Saekano: How to Raise a Boring Girlfriend
-- [ ] Saekano: How to Raise a Boring Girlfriend (TV Series - 13 eps)
-- [ ] Saekano: How to Raise a Boring Girlfriend ♭ (TV Series - 12 eps)
-- [ ] Saekano the Movie: Finale (Movie)
 
 ## Seitokai Yakuindomo
 - [ ] Seitokai Yakuindomo (TV Series - 13 eps)
@@ -255,7 +207,6 @@
 - [ ] Yamada and the Seven Witches (OVA - 2 eps)
 - [ ] Yamada-kun to 7-nin no Majo (ONA - 1 ep)
 - [ ] Yankee-kun na Yamada-kun to Megane-chan to Majo (Special - 1 ep)
-
 
 ## ORESUKI: Are you the only one who loves me?
 - [ ] ORESUKI: Are you the only one who loves me? (TV Series - 12 eps)
@@ -312,16 +263,6 @@
 - [ ] To Love Ru Darkness 2nd OVA (3 eps)
 - [ ] To Love Ru: Multiplication - Mae kara Ushiro kara (1 ep)
 
-## Date A Live
-- [ ] Date A Live (SERIE - 12 eps)
-- [ ] Date A Live: Date to Date (OVA)
-- [ ] Date A Live II (SERIE - 10 eps)
-- [ ] Date A Live II: Kurumi Star Festival (OVA)
-- [ ] Date A Live Movie: Mayuri Judgment (MOVIE)
-- [ ] Date A Live III (SERIE - 12 eps)
-- [ ] Date A Live IV (SERIE - 12 eps)
-- [ ] Date A Live V (SERIE - 12 eps)
-
 ## Gridman Universe
 - [ ] SSSS.GRIDMAN (SERIE - 12 eps)
 - [ ] SSSS.DYNAZENON (SERIE - 12 eps)
@@ -331,7 +272,7 @@
 - [ ] Acchi Kocchi (SERIE - 12 eps)
 - [ ] Acchi Kocchi: Place=Place (OVA - 1 ep)
 - [ ] Acchi Kocchi Youchien (SPECIAL - 12 eps)
- 
+
 ## Baka to Test to Shoukanjuu
 - [ ] Baka to Test to Shoukanjuu (TV Series - 13 eps)
 - [ ] Baka to Test to Shoukanjuu Specials (6 eps)
@@ -339,14 +280,7 @@
 - [ ] Baka to Test to Shoukanjuu Ni! (TV Series - 13 eps)
 - [ ] Baka to Test to Shoukanjuu Ni! Specials (6 eps)
 - [ ] Baka to Test to Shoukanjuu: Christmas Special (1 ep)
- 
-## Nisekoi: False Love
-- [ ] Nisekoi (SERIE - 20 eps)
-- [ ] Nisekoi OVA (OVA - 3 eps)
-- [ ] Nisekoi: (SERIE - 12 eps)
-- [ ] Nisekoi: OVA (OVA - 2 eps)
-- [ ] Nisekoimonogatari (ONA - 1 ep)
- 
+
 ## Mayo Chiki!
 - [ ] Mayo Chiki! (TV Series - 13 eps)
 
@@ -366,11 +300,6 @@
 - [ ] My Wife is the Student Council President OVA (OVA - 1 ep)
 - [ ] My Wife is the Student Council President+! (TV Series - 12 eps)
 - [ ] My Wife is the Student Council President: Wife Theater (Special - 12 eps)
-
-## A Sister's All You Need
-- [ ] A Sister's All You Need (TV Series - 12 eps)
-- [ ] A Sister's All You Need Specials (Special - 2 eps)
-- [ ] ◯◯ sae Ireba Ii. (ONA - 6 eps)
 
 ## Food Wars!
 - [ ] Food Wars! (TV Series - 24 eps)
@@ -487,9 +416,6 @@
 ## Love Is Indivisible by Twins
 - [ ] Love Is Indivisible by Twins (SERIE - 12 eps)
 
-## Gonna be the Twin-Tail!!
-- [ ] Gonna be the Twin-Tail!! (SERIE - 12 eps)
-
 ## Dagashi Kashi
 - [ ] Dagashi Kashi Season 1 (SERIE - 12 eps)
 - [ ] Dagashi Kashi Season 2 (SERIE - 12 eps)
@@ -499,10 +425,6 @@
 
 ## Yano-kun's Ordinary Days
 - [ ] Yano-kun's Ordinary Days (SERIE - 12 eps)
-
-## The Ramparts of Ice
-- [ ] The Ramparts of Ice Season 1 (SERIE - 14 eps)
-- [ ] The Ramparts of Ice Season 2 (SERIE - Announced)
 
 ## Nyan Koi!
 - [ ] Nyan Koi! (SERIE - 12 eps)

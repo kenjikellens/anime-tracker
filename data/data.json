@@ -3536,7 +3536,7 @@
         "id": "re-zero-starting-life-in-another-world",
         "anilistId": null,
         "title": "Re:ZERO - Starting Life in Another World",
-        "status": 0,
+        "status": 1,
         "rating": 6.8,
         "releaseDate": "",
         "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx163134-yieRFbvUOH9a.jpg",
@@ -3649,21 +3649,56 @@
             {
                 "id": "re-zero-season-3",
                 "title": "Re:ZERO Season 3",
-                "status": 0,
+                "status": 1,
                 "type": "SERIE",
-                "rating": 7.1,
+                "rating": 6.7,
                 "watchedEpisodes": [
-                    1
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16
                 ],
                 "episodesCount": 16
             },
             {
                 "id": "re-zero-season-4",
                 "title": "Re:ZERO Season 4",
-                "status": -1,
+                "status": 1,
                 "type": "SERIE",
-                "rating": 0,
-                "watchedEpisodes": [],
+                "rating": 7.4,
+                "watchedEpisodes": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19
+                ],
                 "episodesCount": 19
             },
             {
@@ -6362,7 +6397,7 @@
             "Supernatural"
         ],
         "summary": "",
-        "watchRank": 1,
+        "watchRank": null,
         "timesWatched": 0,
         "items": [
             {

@@ -235,13 +235,13 @@ Hieronder staat de volledige lijst van anime series die je hebt bekeken, inclusi
 - [ ] Rent-a-Girlfriend Season 4 (12 eps)
 - [ ] Rent-a-Girlfriend Season 5 (Airing - Started April 2026)
 
-
 ## Clannad
 - [ ] Clannad (Season 1 - 23 eps)
 - [ ] Clannad: Another World, Tomoyo Chapter (OVA)
 - [ ] Clannad After Story (Season 2 - 24 eps)
 - [ ] Clannad After Story: Another World, Kyou Chapter (OVA)
 - [ ] Clannad (Movie)
+
 ## Domestic Girlfriend
 - [ ] Domestic Girlfriend (TV Series - 12 eps)
 
@@ -287,3 +287,58 @@ Hieronder staat de volledige lijst van anime series die je hebt bekeken, inclusi
 
 ## Yosuga no Sora
 - [x] Yosuga no Sora (TV Series - 12 eps)
+
+## My Matchmaking Partner Is My Student, An Aggressive Trouble-Maker
+- [ ] My Matchmaking Partner Is My Student, An Aggressive Trouble-Maker (TV Series - 12 eps)
+
+## Food for the Soul
+- [ ] Food for the Soul (TV Series - 12 eps)
+
+## Re:ZERO - Starting Life in Another World
+- [ ] Re:ZERO Season 1 (25 eps)
+- [ ] Re:ZERO OVA 1: Memory Snow
+- [ ] Re:ZERO OVA 2: Frozen Bond
+- [ ] Re:ZERO Season 2 (25 eps)
+- [ ] Re:ZERO Season 3 (18 eps
+- [ ] Re:ZERO Season 4 (19 eps)
+- [ ] Re:ZERO Season 5 (Upcoming)
+
+## Date A Live
+- [ ] Date A Live (SERIE - 12 eps)
+- [ ] Date A Live: Date to Date (OVA)
+- [ ] Date A Live II (SERIE - 10 eps)
+- [ ] Date A Live II: Kurumi Star Festival (OVA)
+- [ ] Date A Live Movie: Mayuri Judgment (MOVIE)
+- [ ] Date A Live III (SERIE - 12 eps)
+- [ ] Date A Live IV (SERIE - 12 eps)
+- [ ] Date A Live V (SERIE - 12 eps)
+
+## Nisekoi: False Love
+- [ ] Nisekoi (SERIE - 20 eps)
+- [ ] Nisekoi OVA (OVA - 3 eps)
+- [ ] Nisekoi: (SERIE - 12 eps)
+- [ ] Nisekoi: OVA (OVA - 2 eps)
+- [ ] Nisekoimonogatari (ONA - 1 ep)
+
+## A Sister's All You Need
+- [ ] A Sister's All You Need (TV Series - 12 eps)
+- [ ] A Sister's All You Need Specials (Special - 2 eps)
+- [ ] ◯◯ sae Ireba Ii. (ONA - 6 eps)
+
+## Tomo-chan is a Girl!
+- [ ] Tomo-chan Is a Girl! (TV Series - 13 eps)
+
+## My Friend's Little Sister Has It In For Me
+- [ ] My Friend's Little Sister Has It In for Me! (TV Series - 12 eps)
+
+## Saekano: How to Raise a Boring Girlfriend
+- [ ] Saekano: How to Raise a Boring Girlfriend (TV Series - 13 eps)
+- [ ] Saekano: How to Raise a Boring Girlfriend ♭ (TV Series - 12 eps)
+- [ ] Saekano the Movie: Finale (Movie)
+
+## Gonna be the Twin-Tail!!
+- [ ] Gonna be the Twin-Tail!! (SERIE - 12 eps)
+
+## The Ramparts of Ice
+- [ ] The Ramparts of Ice Season 1 (SERIE - 14 eps)
+- [ ] The Ramparts of Ice Season 2 (SERIE - Announced)
