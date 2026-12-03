@@ -7398,8 +7398,8 @@
         "id": "tsuredure-children",
         "anilistId": 98291,
         "title": "Tsuredure Children",
-        "status": -1,
-        "rating": 0,
+        "status": 1,
+        "rating": 7.4,
         "releaseDate": "2017-07-04",
         "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx98291-LY6txxZTX8We.jpg",
         "studio": "Studio Gokumi",
@@ -7417,10 +7417,23 @@
             {
                 "id": "tsuredure-children-season-1",
                 "title": "Tsuredure Children",
-                "status": -1,
+                "status": 1,
                 "type": "SERIE",
-                "rating": 0,
-                "watchedEpisodes": [],
+                "rating": 7.4,
+                "watchedEpisodes": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12
+                ],
                 "episodesCount": 12
             }
         ]
