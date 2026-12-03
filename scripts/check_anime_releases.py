@@ -334,14 +334,6 @@ def apply_updates(data: list[dict], delay: float, deep: bool, retries: int, retr
 
     for anime in data:
         anime_id = anime.get("id")
-        if is_fully_watched(anime):
-            report["skipped"].append({"anime": anime_id, "title": anime.get("title"), "reason": "fully watched anime is immutable"})
-            continue
-
-        if anime.get("status") not in WATCH_STATUSES:
-            anime["status"] = -1
-            report["updated"].append({"anime": anime_id, "title": anime.get("title"), "field": "status", "to": -1})
-
         try:
             candidates, rejected = collect_candidates(anime, delay, deep, retries, retry_delay)
         except (OSError, URLError, HTTPError, RuntimeError, ValueError) as exc:
@@ -363,10 +355,13 @@ def apply_updates(data: list[dict], delay: float, deep: bool, retries: int, retr
 
             if existing:
                 current = existing.get("status")
-                if current in RELEASE_STATUSES and status in RELEASE_STATUSES and current != status:
-                    existing["status"] = status
-                    existing["watchedEpisodes"] = []
-                    report["updated"].append({"anime": anime_id, "title": existing.get("title"), "from": current, "to": status})
+                if current in RELEASE_STATUSES:
+                    next_status = status if status in RELEASE_STATUSES else -1
+                    if current != next_status:
+                        existing["status"] = next_status
+                        report["updated"].append({"anime": anime_id, "title": existing.get("title"), "from": current, "to": next_status})
+                    else:
+                        report["skipped"].append({"anime": anime_id, "title": title, "reason": "release status unchanged"})
                 else:
                     report["skipped"].append({"anime": anime_id, "title": title, "reason": "already tracked"})
                 continue

@@ -31,7 +31,8 @@ flowchart TD
     
     %% Nieuwe anime
     Exists -- Nee --> Discover[Stap 2: Franchise en releases opzoeken]
-    Discover --> AniList[Metadata ophalen via AniList API]
+    Discover --> Official[Officiële bronnen en betrouwbare berichtgeving controleren]
+    Official --> AniList[AniList aanvullend raadplegen]
     AniList --> SaveData[Stap 3: Opslaan in data.json, te_bekijken.md & shortlist.md]
     SaveData --> Summary[Stap 4: Kort en helder overzicht tonen aan gebruiker]
 ```
@@ -60,11 +61,13 @@ Zoek eerst in `data/data.json`, `docs/data/shortlist.md` en `docs/data/te_bekijk
 
 ### Stap 2: Franchise en metadata opzoeken (alleen bij nieuwe anime)
 Als de anime nog **niet** bestaat:
-1. **Zoek de complete franchise op**:
-   - Zoek via web/MAL/AniList naar alle officiële onderdelen (seizoenen, films, OVA's, ONA's, specials, spin-offs).
-2. **Haal metadata op via AniList API**:
-   - Officiële Engelse titel, AniList ID, cover image URL (`medium`/`large`), studio, jaar, genres, korte samenvatting (`summary`, via `description(asHtml: false)` zonder HTML/bronnotities) en startdatum.
-   - *Let op*: AniList API wordt uitsluitend gebruikt voor het ophalen van metadata bij het toevoegen van nieuwe items.
+1. **Zoek en verifieer de complete franchise**:
+   - Begin bij officiële franchise-, studio-, producent- en omroepkanalen en controleer betrouwbare anime-nieuwsbronnen voor onderdelen (seizoenen, films, OVA's, ONA's, specials en spin-offs).
+   - Gebruik AniList en MAL alleen aanvullend; ze kunnen achterlopen of verkeerde relaties tonen. Een ontbrekende AniList-vermelding is geen reden om een officieel bevestigde release niet toe te voegen.
+   - Controleer elke franchise-relatie afzonderlijk. Neem crossovers/verzamelseries zoals Isekai Quartet niet op zonder officiële bevestiging dat die bij de gevraagde franchise horen.
+2. **Haal metadata op**:
+   - Gebruik officiële bronnen als primaire bron voor titel, status en releasedetails. Raadpleeg AniList aanvullend voor metadata als die overeenkomt met de officiële informatie.
+   - Verzamel de Engelse titel, AniList ID indien beschikbaar, cover image URL, studio, jaar, genres, samenvatting en startdatum.
 
 ---
 
@@ -113,7 +116,10 @@ Voeg het anime object toe met status `-1` (Te bekijken) en rating `0`:
 - **Belangrijk**:
   - Geef een parent anime **nooit** status `2` of `3`.
   - Gebruik nooit tekst zoals `"New"` als status.
-  - Pas nooit automatisch anime aan waarvan de parent status `1` is of waar alle items al bekeken zijn.
+  - De status `1` van een parent of bekeken items is geen reden om een franchise over te slaan wanneer een nieuw item wordt toegevoegd.
+  - Bestaande gegevens van een franchise blijven ongewijzigd: overschrijf geen titels, AniList ID's, metadata, episodeaantallen, ratings, parent-statussen, bekeken status (`0`/`1`) of `watchedEpisodes`.
+  - Als de gebruiker een nieuw seizoen, film, OVA, ONA of special aan een bestaande franchise wil toevoegen, voeg alleen het nieuwe item toe. Verander bestaande itemstatussen alleen als het expliciet om een release-status gaat: `Upcoming` (`2`) ↔ `Airing` (`3`), en `2`/`3` → `-1` (**Te bekijken**) wanneer volledig uitgebracht. Behoud alle kijkvoortgang.
+  - Gebruik de officiële Engelse titel en controleer AniList's titel tegen officiële bronnen en betrouwbare berichtgeving. Als de franchise al bestaat, voeg het item toe onder die bestaande franchise; maak geen tweede parent aan.
 
 #### 2. In `docs/data/te_bekijken.md`
 Voeg de franchise toe met ongecheckte items:

@@ -294,7 +294,7 @@
             {
                 "id": "rascal-does-not-dream-of-a-dear-friend",
                 "title": "Rascal Does Not Dream of a Dear Friend",
-                "status": 3,
+                "status": -1,
                 "type": "MOVIE",
                 "rating": 0,
                 "watchedEpisodes": [],
@@ -929,7 +929,7 @@
             {
                 "id": "the-angel-next-door-s2",
                 "title": "The Angel Next Door Spoils Me Rotten Season 2",
-                "status": 3,
+                "status": -1,
                 "type": "SERIE",
                 "rating": 0,
                 "watchedEpisodes": [],
@@ -2317,7 +2317,7 @@
             {
                 "id": "blue-box-s2",
                 "title": "Blue Box Season 2",
-                "status": 2,
+                "status": 3,
                 "type": "SERIE",
                 "rating": 0,
                 "watchedEpisodes": [],
@@ -2852,7 +2852,7 @@
             {
                 "id": "chitose-is-in-the-ramune-bottle-cour-2",
                 "title": "Chitose Is in the Ramune Bottle Cour 2",
-                "status": 2,
+                "status": 3,
                 "type": "SERIE",
                 "rating": 0,
                 "watchedEpisodes": [],
@@ -6856,7 +6856,7 @@
             {
                 "id": "the-ramparts-of-ice-season-2",
                 "title": "The Ramparts of Ice Season 2",
-                "status": 2,
+                "status": 3,
                 "type": "SERIE",
                 "rating": 0,
                 "watchedEpisodes": [],
