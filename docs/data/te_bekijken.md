@@ -518,3 +518,12 @@
 ## OniAi
 - [ ] OniAi (SERIE - 12 eps)
 - [ ] OniAi Specials (SPECIAL - 6 eps)
+
+
+## Marika's Love Meter Malfunction
+- [ ] Marika's Love Meter Malfunction (SERIE - 8 eps)
+
+## I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too
+- [ ] I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too (SERIE - 13 eps)
+- [ ] I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too (Special) - The Legendary Dragon—Awakens (SPECIAL - 1 ep)
+- [ ] I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too Season 2 (SERIE - Upcoming)

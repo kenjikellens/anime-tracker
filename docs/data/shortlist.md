@@ -56,6 +56,7 @@
 - Horimiya
 - How a Realist Hero Rebuilt the Kingdom
 - Hundred
+- I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too
 - I Made Friends with the Second Prettiest Girl in My Class
 - I want to eat your pancreas
 - Inexpressive Kashiwada and Expressive Oota
@@ -69,6 +70,7 @@
 - Love is Like a Cocktail
 - Love, Chunibyo & Other Delusions!
 - Makeine: Too Many Losing Heroines!
+- Marika's Love Meter Malfunction
 - Masamune-kun's Revenge
 - Mayo Chiki!
 - Medaka Kuroiwa is Impervious to My Charms

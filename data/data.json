@@ -7754,5 +7754,86 @@
                 "episodesCount": 6
             }
         ]
+    },
+    {
+        "id": "marikas-love-meter-malfunction",
+        "anilistId": 202523,
+        "title": "Marika's Love Meter Malfunction",
+        "status": -1,
+        "rating": 0,
+        "releaseDate": "2026-04-06",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202523-NHeyiypiPnGP.jpg",
+        "studio": "studio LEO",
+        "year": 2026,
+        "genres": [
+            "Comedy",
+            "Drama",
+            "Ecchi",
+            "Romance",
+            "Supernatural"
+        ],
+        "summary": "Confessing to his childhood friend Marika seemed impossible for an unpopular boy, so he wished upon a shooting star—and woke up able to see everyone's love meter like in a dating sim. When he checks Marika's meter, it's so low it's practically broken, leaving him wondering why she acts so nice to him.",
+        "watchRank": null,
+        "timesWatched": 0,
+        "items": [
+            {
+                "id": "marikas-love-meter-malfunction-s1",
+                "title": "Marika's Love Meter Malfunction",
+                "status": -1,
+                "type": "SERIE",
+                "rating": 0,
+                "watchedEpisodes": [],
+                "episodesCount": 8
+            }
+        ]
+    },
+    {
+        "id": "i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too",
+        "anilistId": 153845,
+        "title": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",
+        "status": -1,
+        "rating": 0,
+        "releaseDate": "2023-04-04",
+        "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx153845-C47aoKy7wf19.jpg",
+        "studio": "Millepensee",
+        "year": 2023,
+        "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Romance"
+        ],
+        "summary": "Bullied at school and neglected by his parents, Yuuya inherits his late grandfather's home and discovers a mysterious door leading to a magical world. There he gains rare treasures and powerful skills that he can bring back to Earth for a new lease on life.",
+        "watchRank": null,
+        "timesWatched": 0,
+        "items": [
+            {
+                "id": "i-got-a-cheat-skill-in-another-world-s1",
+                "title": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",
+                "status": -1,
+                "type": "SERIE",
+                "rating": 0,
+                "watchedEpisodes": [],
+                "episodesCount": 13
+            },
+            {
+                "id": "i-got-a-cheat-skill-in-another-world-special",
+                "title": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too (Special) - The Legendary Dragon—Awakens",
+                "status": -1,
+                "type": "SPECIAL",
+                "rating": 0,
+                "watchedEpisodes": [],
+                "episodesCount": 1
+            },
+            {
+                "id": "i-got-a-cheat-skill-in-another-world-s2",
+                "title": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too Season 2",
+                "status": 2,
+                "type": "SERIE",
+                "rating": 0,
+                "watchedEpisodes": [],
+                "episodesCount": null
+            }
+        ]
     }
 ]
