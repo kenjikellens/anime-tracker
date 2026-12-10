@@ -7308,7 +7308,7 @@
         "anilistId": 15809,
         "title": "The Devil is a Part-Timer!",
         "status": 0,
-        "rating": 0,
+        "rating": 7,
         "releaseDate": "2013-04-04",
         "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx15809-ECv3HyOYJKrk.jpg",
         "studio": "WHITE FOX",
@@ -7328,7 +7328,7 @@
                 "title": "The Devil is a Part-Timer!",
                 "status": 0,
                 "type": "SERIE",
-                "rating": 0,
+                "rating": 5.8,
                 "watchedEpisodes": [
                     1
                 ],
@@ -7337,10 +7337,23 @@
             {
                 "id": "the-devil-is-a-part-timer-season-2",
                 "title": "The Devil is a Part-Timer! Season 2",
-                "status": -1,
+                "status": 1,
                 "type": "SERIE",
-                "rating": 0,
-                "watchedEpisodes": [],
+                "rating": 7,
+                "watchedEpisodes": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12
+                ],
                 "episodesCount": 12
             },
             {
@@ -7832,7 +7845,7 @@
                 "type": "SERIE",
                 "rating": 0,
                 "watchedEpisodes": [],
-                "episodesCount": null
+                "episodesCount": 0
             }
         ]
     }
